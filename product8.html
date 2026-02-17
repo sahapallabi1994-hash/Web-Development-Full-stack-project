@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Feedback Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles/general.css">
+        <link rel="stylesheet" href="styles/header&sidebar.css">
+        <link rel="stylesheet" href="styles/video-grid.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 0;
+            padding-top:80px;
+        }
+        .container {
+            width: 50%;
+            margin: auto;
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 10px;
+        }
+  
+        .image-section {
+            text-align: center;
+        }
+        .image-section img {
+            max-height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .description{
+            padding-right:10px ;
+            text-align: left;
+            font-weight: 400;
+        }
+        .comments {
+            margin-top: 10px;
+        }
+        .personal-details {
+            display: flex;
+            align-items: center;
+            margin-top: 20px;
+            padding: 10px;
+            border-top: 1px solid #ddd;
+        }
+        .profile-pic {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+        .design-test{
+            color: rgb(135, 135, 135);
+        }
+        .designer-name{
+            margin-top: 0px;
+            margin-bottom: 0px;
+            padding-left: 4px;
+            font-size: 20px;
+        }
+        .description {
+            margin-top: 4px;
+            background: #f9f9f9;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .feedback-div{
+            text-align: center;
+        }
+        .feedback-form{
+            margin-top: 30px;
+            background-color: rgb(69, 131, 202);
+            border-width: 1px;
+            height: 40px;
+            border-radius: 20px;
+            color: white;
+            
+        }
+    </style>
+</head>
+<body>
+  
+    <div class="header">
+        <div class="left-content">
+            <a style="text-decoration: none;" href="youtube.html">
+                <div class="home-button">
+                  <img class="home-button-img" src="logo/back-arrow.png">
+                </div>
+                </a>
+          <img class="web-logo" src="logo/web-logo.png">
+          <p class="webiste-name">REVIEW-DESIGN</p>
+        </div>
+        <div class="center-content">
+            <input class="search-box" type="text" placeholder="Search">
+            <button class="search-button"> <img src="logo/search.svg"> </button>
+            <button class="voice-search-icon"> <img src="logo/voice-search-icon.svg"> </button>
+        </div>
+
+        <div class="right-content"> 
+            <a style="text-decoration: none;" href="notification.html">      
+            <img class="notifications" src="logo/notifications.svg">
+            </a>
+            <a href="login-page/login.html">
+            <img class="user-pic" src="logo/user-logo8.jpg">
+            </a>
+          </div>
+    </div>
+
+    <div class="side-bar">
+        <a style="text-decoration: none;" href="upload-design-page/index.html">
+        <div class="sidebar-link">
+          
+          <img src="logo/explore.svg">
+          <div >Explore</div>
+        </div>
+        </a>
+        <a style="text-decoration: none;" href="subscription.html">
+        <div class="sidebar-link">
+          <div>
+          <img src="logo/subscriptions.svg">
+        </div>
+          <div>subscriptions</div>
+        </div>
+        </a>
+        <a style="text-decoration: none;" href="library.html">
+        <div class="sidebar-link">
+          <img src="logo/library.svg">
+          <div>library</div>
+        </div>
+        </a>
+    </div>
+  
+    <div class="container">
+        <div class="image-section">
+            <h2>COFFEEBEANS PACKAGING DESIGN</h2>
+            <img src="pic/images-2.jpg" alt="Uploaded Image">
+            
+            <p class="description">This packaging design uses kraft paper to create a natural, eco-friendly feel that aligns perfectly with organic or artisanal spice products. The triangular cut-out window not only offers a peek at the vibrant spices inside but also adds a modern, geometric twist. Minimal typography and smart color accents help differentiate flavors while maintaining a clean, premium look. It’s sustainable, stylish, and functional—perfect for the modern kitchen.
+            </p>
+        </div>
+        <div class="personal-details">
+            <img src="pic/channel-8.jpg" alt="Profile Picture" class="profile-pic">
+            <div>
+                <p class="design-test">Designed by...</p>
+                <h4 class="designer-name">Rachel Sheldon</h4>
+                <div class="description"> Known for his sleek, minimalist redesign concepts, including a viral rebranding concept for Microsoft and smart packaging ideas. ​
+                </div>
+            </div>
+        </div>
+        
+        <div class="comments">
+            <h3>Recent Comments</h3>
+            <div class="personal-details">
+                <img src="pic/CMNT-PIC10.jpg" alt="Profile Picture" class="profile-pic">
+                <div>
+                    <h4 class="designer-name">Svabhu Kohli </h4>
+                    <div class="description">The use of kraft paper gives the packaging a sustainable and earthy vibe, which strongly appeals to eco-conscious consumers.</div>
+                </div>
+            </div>
+            <div class="personal-details">
+                <img src="pic/CMNT-PIC15.jpg" alt="Profile Picture" class="profile-pic">
+                <div>
+                    <h4 class="designer-name">Arjun Rathi</h4>
+                    <div class="description">The triangular cut-out not only shows off the vibrant spices but also adds a stylish, modern twist that enhances shelf presence.</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="comments">
+            <h3>Leave a Comment</h3>
+            <textarea rows="4" style="width: 100%;" placeholder="Enter your Feedback here"></textarea>
+            <a href="comment-submit.html"><button>submit</button></a>
+        </div>
+        <div class="feedback-div">
+             <a href="feedback-form/index.html"><button class="feedback-form">Feedback-form</button></a>
+        </div>
+    </div>
+    
+    <script src="scripts/script.js"></script>
+</body>
+</html>
